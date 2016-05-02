@@ -25,12 +25,29 @@ dispatch({
 
 ## Rendering in your JSX/TSX component
 ```jsx
+import {ReduxAlert} from 'ReduxAlert';
+
+/*
+Further down in the component's render method...
+*/
+
 { /* Listen for alerts using id */ }
 <ReduxAlert id="customAlertId" />
 ```
 
 # Optional: Custom styling and layout
+```jsx
+import {ReduxAlert, MessageText} from 'ReduxAlert';
 
+/*
+Further down in the component's render method...
+*/
+
+{ /* Make message text bolder */ }
+<ReduxAlert id="customAlertId">
+  <strong><MessageText /></strong>
+</ReduxAlert>
+```
 # Optional: Fully custom render
 
 # Reference
