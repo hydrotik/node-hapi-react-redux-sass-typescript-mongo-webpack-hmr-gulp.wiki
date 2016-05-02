@@ -1,18 +1,29 @@
 # Basic Usage
-## Types/imports
-`REDUXALERT_DISPLAY`
+## Interfaces and types
 
-`REDUXALERT_DISMISS`
+_ReduxAlertType_
+```
+export enum ReduxAlertType {
+    None = 0,
+    Info,
+    Success,
+    Warning,
+    Error
+}
+```
 
-`ReduxAlertType`
+_IReduxAlertState_
+```
+export interface IReduxAlertState {
+    visible: boolean
+    options?: {
+        alertType?: ReduxAlertType,
+        messageText?: string,
+        custom?: any
+    }
+}
+```
 
-`IReduxAlertState`
-
-`ReduxAlert`
-
-`MessageText`
-
-`Custom`
 
 ## Actions
 `REDUXALERT_DISPLAY`
