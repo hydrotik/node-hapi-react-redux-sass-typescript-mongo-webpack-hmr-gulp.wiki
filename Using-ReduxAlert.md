@@ -1,8 +1,34 @@
 # Basic Usage
 
+## In your actions
+```
+import {ReduxAlertType} from 'ReduxAlert'
 
-## Rendering
-`<ReduxAlert id="customAlertId" />`
+...
+
+// Inside your action creator...
+function myActionCreator() {
+...
+dispatch(someOtherAction());
+
+// Now dispatch the alert action...
+dispatch({
+  type: REDUXALERT_DISPLAY,
+  id: "customAlertId",
+  options: {
+    alertType: ReduxAlertType.Info
+    messageText: "My Message"
+  }
+});
+...
+}
+```
+
+## Rendering in your JSX/TSX component
+```
+{ /* Listen for alerts using id */ }
+<ReduxAlert id="customAlertId" />
+```
 
 # Optional: Custom styling and layout
 
