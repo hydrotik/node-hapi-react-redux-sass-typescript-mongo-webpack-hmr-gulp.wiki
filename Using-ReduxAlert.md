@@ -1,6 +1,22 @@
 # Basic Usage
+## Types/imports
+`REDUXALERT_DISPLAY`
+
+`REDUXALERT_DISMISS`
+
+`ReduxAlertType`
+
+`IReduxAlertState`
+
+`ReduxAlert`
+
+`MessageText`
+
+`Custom`
+
 ## Actions
 `REDUXALERT_DISPLAY`
+
 `REDUXALERT_DISMISS`
 
 ## Action structure
@@ -17,7 +33,7 @@
 ```
 
 ## Rendering
-`<ReduxAlert id="
+`<ReduxAlert id="customAlertId" />`
 
 # Optional: Custom styling and layout
 
