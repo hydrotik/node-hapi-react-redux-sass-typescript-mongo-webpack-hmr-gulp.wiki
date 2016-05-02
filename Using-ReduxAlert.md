@@ -1,14 +1,13 @@
 # Basic Usage
 
 ## In your actions
-```
+```javascript
 import {ReduxAlertType} from 'ReduxAlert'
 
-...
 
 // Inside your action creator...
 function myActionCreator() {
-...
+
 dispatch(someOtherAction());
 
 // Now dispatch the alert action...
@@ -20,7 +19,7 @@ dispatch({
     messageText: "My Message"
   }
 });
-...
+
 }
 ```
 
