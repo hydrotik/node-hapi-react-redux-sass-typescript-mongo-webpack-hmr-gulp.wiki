@@ -38,7 +38,7 @@ dispatch({
 ## Interfaces and types
 
 _ReduxAlertType_
-```javascript
+```typescript
 export enum ReduxAlertType {
     None = 0,
     Info,
@@ -49,7 +49,7 @@ export enum ReduxAlertType {
 ```
 
 _IReduxAlertState_
-```javascript
+```typescript
 export interface IReduxAlertState {
     visible: boolean
     options?: {
