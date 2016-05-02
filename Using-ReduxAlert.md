@@ -24,7 +24,7 @@ dispatch({
 ```
 
 ## Rendering in your JSX/TSX component
-```
+```jsx
 { /* Listen for alerts using id */ }
 <ReduxAlert id="customAlertId" />
 ```
