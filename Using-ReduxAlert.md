@@ -1,4 +1,15 @@
 # Basic Usage
+
+
+## Rendering
+`<ReduxAlert id="customAlertId" />`
+
+# Optional: Custom styling and layout
+
+# Optional: Fully custom render
+
+# Reference
+
 ## Interfaces and types
 
 _ReduxAlertType_
@@ -23,8 +34,6 @@ export interface IReduxAlertState {
     }
 }
 ```
-
-
 ## Actions
 `REDUXALERT_DISPLAY`
 
@@ -42,11 +51,3 @@ export interface IReduxAlertState {
   }
 }
 ```
-
-## Rendering
-`<ReduxAlert id="customAlertId" />`
-
-# Optional: Custom styling and layout
-
-# Optional: Fully custom render
-
