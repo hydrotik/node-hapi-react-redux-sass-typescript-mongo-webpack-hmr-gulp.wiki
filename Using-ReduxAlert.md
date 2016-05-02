@@ -49,9 +49,9 @@ Further down in the component's render method...
 </ReduxAlert>
 ```
 # Optional: Fully custom render
+## _TODO_
 
 # Reference
-
 ## Interfaces and types
 
 _ReduxAlertType_
